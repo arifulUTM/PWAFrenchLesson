@@ -83,12 +83,52 @@ input[type=text]:focus,input:not([type]):focus{outline:none;border-bottom-color:
 .chip span:lang(bn),.chip span.bnc{font-size:15px}
 .ctl .lbl{font-size:13px;color:var(--gr);min-width:34px}
 @media (prefers-reduced-motion:no-preference){.item{transition:background .3s}}
+
+/* ---- v2 look ---- */
+:root{--card:#fff;--shadow:0 1px 2px rgba(23,38,107,.06),0 6px 18px rgba(23,38,107,.07);--accent:#2a4bd7;--accent2:#e03a52}
+@media (prefers-color-scheme:dark){:root{--card:#18203d;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25);--accent:#7f9bff}}
+body{background:radial-gradient(900px 320px at 50% -80px,rgba(42,75,215,.13),transparent 70%),var(--paper)}
+main{padding:14px 14px 210px}
+.top{background:linear-gradient(135deg,#1d3fd0,#2a4bd7 55%,#5b3fd0);color:#fff;border-radius:20px;padding:20px 20px 18px;box-shadow:var(--shadow);align-items:center}
+h1{font-size:28px;color:#fff}
+.top .sub{margin:6px 0 0;font-size:13px;opacity:.85}
+.flag{margin-top:12px;width:72px}
+#inst{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.secbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:14px 0;padding:4px;background:var(--sheet);border:1px solid var(--rule);border-radius:999px;box-shadow:var(--shadow)}
+.secbar button{border:0;background:transparent;color:var(--gr);padding:10px 6px;font-size:15px;border-radius:999px}
+.secbar button.on{background:var(--accent);color:#fff;box-shadow:0 2px 8px rgba(42,75,215,.35)}
+.secbar small{background:rgba(127,127,127,.2);border-radius:99px;padding:1px 7px;font-size:11px;opacity:1;margin-left:6px}
+.secbar button.on small{background:rgba(255,255,255,.25)}
+#flt{background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:12px;box-shadow:var(--shadow)}
+#flt label{flex:1 1 130px}
+details{background:var(--card);border:1px solid var(--rule);border-radius:18px;box-shadow:var(--shadow);margin:0 0 14px;padding:0 14px;overflow:hidden}
+summary{border-bottom:0;padding:16px 0;font-size:19px}
+details[open] summary{border-bottom:1px solid var(--rule)}
+summary::after{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--paper);color:var(--accent);font:600 20px/1 system-ui}
+details>.sec{margin:12px 0 6px;border-radius:999px;color:var(--accent);border-color:var(--accent)}
+.item{grid-template-columns:46px 1fr;column-gap:14px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.item:last-child{border-bottom:0}
+.item::before{display:none}
+.item.now{background:var(--now);margin:0 -14px;padding:14px;border-radius:12px;border-bottom-color:transparent}
+.ic{width:46px;height:46px;border-radius:50%;background:var(--accent);color:#fff;padding:0 0 0 3px;box-shadow:0 3px 8px rgba(42,75,215,.3)}
+.ic:active{transform:scale(.94)}
+.fr{font-size:24px}
+.ipa{background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:2px 9px;font-size:14px;color:var(--accent);margin-top:6px}
+.ph{margin-top:7px}
+.bn{font-size:19px;margin-top:8px}
+.en{font-size:15px;margin-top:3px}
+.nt{border-radius:12px;border-left:4px solid var(--accent2);margin:14px 0 8px}
+.nt .ex .ic{width:34px;height:34px;box-shadow:none}
+.player{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));border:1px solid var(--rule);border-radius:22px;padding:12px 14px;box-shadow:0 10px 30px rgba(10,20,70,.22)}
+#playAll{background:linear-gradient(135deg,#2a4bd7,#5b3fd0);color:#fff;border-radius:999px;padding:12px 24px}
+#stop{padding:11px 16px}
+.chip input:checked+span{background:var(--accent);border-color:var(--accent);color:#fff}
 </style>
 </head>
 <body>
 <main>
 <header class="top">
-  <div><h1>Mon français A1</h1><div class="flag"><i></i><i></i><i></i></div></div>
+  <div><h1>Mon français A1</h1><p class="sub">Class · Book · Other</p><div class="flag"><i></i><i></i><i></i></div></div>
   <button id="inst" class="sec" hidden>Install app</button>
 </header>
 
