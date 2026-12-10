@@ -32,6 +32,7 @@ button:disabled{opacity:.45}
 .tabs{display:flex;gap:24px;border-bottom:1px solid var(--rule);margin:16px 0 14px}
 .tabs button{background:none;color:var(--gr);border-radius:0;padding:10px 2px;border-bottom:3px solid transparent;margin-bottom:-1px;font-size:16px}
 .tabs button.on{color:var(--ink);border-bottom-color:var(--red)}
+.secbar{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}.secbar button{background:var(--sheet);color:var(--gr);border:1px solid var(--rule);padding:8px 14px;font-size:14px}.secbar button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}.secbar small{opacity:.7;font-weight:500;margin-left:4px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .note{font-size:13px;color:var(--gr)}a{color:var(--blue)}
 select{font:inherit;font-size:14px;padding:8px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--sheet);color:var(--ink);max-width:100%}
@@ -90,9 +91,9 @@ input[type=text]:focus,input:not([type]):focus{outline:none;border-bottom-color:
   <div><h1>Mon français A1</h1><div class="flag"><i></i><i></i><i></i></div></div>
   <button id="inst" class="sec" hidden>Install app</button>
 </header>
-<nav class="tabs"><button data-t="lessons">Lessons</button><button data-t="notes">My notes</button></nav>
 
 <section id="tLessons">
+  <div class="secbar" id="secbar"></div>
   <div class="row" id="flt" style="margin-bottom:12px" hidden>
     <label class="note">Lesson <select id="lsn"></select></label>
     <label class="note">Words per group <select id="gsz"><option>10</option><option>20</option><option>50</option></select></label>
@@ -101,28 +102,6 @@ input[type=text]:focus,input:not([type]):focus{outline:none;border-bottom-color:
   <div id="lessons"></div>
 </section>
 
-<section id="tNotes">
-  <div class="card">
-    <input id="fr" placeholder="Français (ex: Bonjour)" autocapitalize="none">
-    <input id="ipa" placeholder="IPA (ex: /bɔ̃.ʒuʁ/)" autocapitalize="none" autocomplete="off">
-    <input id="bnph" placeholder="বাংলা উচ্চারণ (যেমন: বঁজুর)" lang="bn">
-    <input id="enph" placeholder="English sound (ex: bohn-ZHOOR)" autocapitalize="none" autocomplete="off">
-    <input id="bn" placeholder="বাংলা অর্থ" lang="bn">
-    <input id="en" placeholder="English meaning">
-    <p class="note" style="margin:0 0 8px"><a id="lk" href="https://en.wiktionary.org/wiki/Wiktionary:Main_Page" target="_blank" rel="noopener">Look up IPA on Wiktionary ↗</a></p>
-    
-    <div class="row" style="margin-top:10px"><button id="save">Save today</button></div>
-  </div>
-  <div id="notes"></div>
-  <div class="card">
-    <div class="row">
-      <button id="exp" class="sec">⬇ Export backup</button>
-      <button id="imp" class="sec">⬆ Import backup</button>
-      <input type="file" id="impf" accept=".json,application/json" hidden>
-    </div>
-    <p class="note" id="bk" style="margin:8px 0 0">Backup saves your notes in one .json file.</p>
-  </div>
-</section>
 </main>
 
 <div class="player"><div class="in">
@@ -145,38 +124,45 @@ input[type=text]:focus,input:not([type]):focus{outline:none;border-bottom-color:
 <script>
 const $=id=>document.getElementById(id);
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
-let gsz=20,grp='all',lsn='all';try{gsz=+localStorage.getItem('fr-gsz')||20;grp=localStorage.getItem('fr-grp')||'all';lsn=localStorage.getItem('fr-lsn')||'all'}catch(e){}
-let notes=[],recs={},lessons=[],db=null,mem=false,tab='lessons',pend=null,runId=0,rec=null,ip=null;
+// three separate sections, each with its own folder and its own lesson numbers (1, 2, 3 ...)
+const SECTIONS=[
+  {id:'class',name:'Class',dir:'data/class',pre:'class-'},
+  {id:'book',name:'Book',dir:'data/book',pre:'book-'},
+  {id:'other',name:'Other',dir:'data/other',pre:''}
+];
+let sec='class';try{const s=localStorage.getItem('fr-sec');if(SECTIONS.some(x=>x.id===s))sec=s}catch(e){}
+let gsz=20,grp='all',lsn='all',allL={};
+function loadF(){try{gsz=+localStorage.getItem('fr-gsz')||20;grp=localStorage.getItem('fr-grp-'+sec)||'all';lsn=localStorage.getItem('fr-lsn-'+sec)||'all'}catch(e){gsz=20;grp='all';lsn='all'}}
+loadF();
+let recs={},lessons=[],pend=null,runId=0,rec=null,ip=null;
 const aud=$('aud');
 
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();ip=e;$('inst').hidden=false});
 $('inst').onclick=async()=>{if(ip){ip.prompt();ip=null;$('inst').hidden=true}};
 
-// ---------- storage
-function openDB(){return new Promise((res,rej)=>{try{const r=indexedDB.open('fr-a1',1);r.onupgradeneeded=()=>{r.result.createObjectStore('notes',{keyPath:'id'});r.result.createObjectStore('rec',{keyPath:'id'})};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
-function tx(st,mode,fn){return new Promise((res,rej)=>{const t=db.transaction(st,mode);const q=fn(t.objectStore(st));t.oncomplete=()=>res(q&&q.result);t.onerror=()=>rej(t.error)})}
-async function put(st,v){if(!mem)try{await tx(st,'readwrite',s=>s.put(v))}catch(e){mem=true}}
-async function del(st,id){if(!mem)try{await tx(st,'readwrite',s=>s.delete(id))}catch(e){}}
-async function load(){
-  try{db=await openDB();notes=await tx('notes','readonly',s=>s.getAll())||[];(await tx('rec','readonly',s=>s.getAll())||[]).forEach(x=>recs[x.id]=x.blob)}catch(e){mem=true}
-  render();
-  await loadLessons();
-}
+// ---------- state (no database: lessons come only from the JSON files)
+async function load(){render();await loadLessons()}
 
-// auto-load data/lessons/lesson-1.json, lesson-2.json, ... (stops after 3 missing numbers in a row)
+// auto-load <section folder>/lesson-1.json, lesson-2.json, ... for each section (stops after 3 missing numbers in a row)
 let sig='',pageSig=null;
-async function loadLessons(){
+async function loadSection(S){
   const got=[];
   for(let n=1,miss=0;miss<3&&n<=500;n++){
     try{
-      const r=await fetch('data/lessons/lesson-'+n+'.json',{cache:'no-cache'});if(!r.ok)throw 0;
+      const r=await fetch(S.dir+'/lesson-'+n+'.json',{cache:'no-cache'});if(!r.ok)throw 0;
       const j=await r.json();
-      (j.lessons||[j]).forEach(l=>{if(l&&(Array.isArray(l.items)||Array.isArray(l.notes))){l.items=l.items||[];l.notes=Array.isArray(l.notes)?l.notes:[];l.id=l.id||n;l.title=l.title||'Lesson '+l.id;l.items.forEach((it,i)=>{it.id=it.id||'L'+l.id+'-'+String(i+1).padStart(2,'0')});got.push(l)}});
+      (j.lessons||[j]).forEach(l=>{if(l&&(Array.isArray(l.items)||Array.isArray(l.notes))){l.items=l.items||[];l.notes=Array.isArray(l.notes)?l.notes:[];l.id=l.id||n;l.title=l.title||'Lesson '+l.id;l.items.forEach((it,i)=>{it.id=it.id||S.pre+'L'+l.id+'-'+String(i+1).padStart(2,'0')});got.push(l)}});
       miss=0;
     }catch(e){miss++}
   }
-  if(got.length){got.sort((a,b)=>a.id-b.id);const s2=JSON.stringify(got);if(s2!==sig){sig=s2;lessons=got;if(!rec)render()}}
+  got.sort((a,b)=>a.id-b.id);return got;
+}
+async function loadLessons(){
+  const res=await Promise.all(SECTIONS.map(loadSection)),next={};
+  SECTIONS.forEach((S,i)=>next[S.id]=res[i]);
+  const s2=JSON.stringify(next);
+  if(s2!==sig){sig=s2;allL=next;lessons=allL[sec]||[];if(!rec)render()}
 }
 // pick up new lessons whenever the app comes back to the screen
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&!rec){loadLessons();checkPage()}});
@@ -185,7 +171,7 @@ async function checkPage(){
   try{
     const t=await (await fetch('index.html',{cache:'no-cache'})).text();let h=0;for(let i=0;i<t.length;i++)h=(h*31+t.charCodeAt(i))|0;
     if(pageSig===null)pageSig=h;
-    else if(pageSig!==h&&aud.paused&&!rec&&!pend&&!['fr','ipa','bnph','enph','bn','en'].some(k=>$(k).value))location.reload();
+    else if(pageSig!==h&&aud.paused&&!rec&&!pend)location.reload();
   }catch(e){}
 }
 // every 10 seconds (while the app is on screen): check for new lessons and a new app version
@@ -229,11 +215,11 @@ async function run(list){
   }while($('loop').checked&&my===runId&&list.length);
   if(my===runId){$('status').textContent='Done.';markNow(null)}
 }
-$('playAll').onclick=()=>run(tab==='lessons'?view().flatMap(([l,items])=>items):[...notes].sort((a,b)=>a.ts-b.ts));
+$('playAll').onclick=()=>run(view().flatMap(([l,items])=>items));
 $('stop').onclick=()=>{stopAll();$('status').textContent='Stopped.'};
 
 // ---------- render
-function row(it,canDel){
+function row(it){
   const r=el('div','item'),t=el('div','t');r.dataset.id=it.id;
   const b=el('button','ic','▶');b.onclick=()=>{stopAll();playOne(it)};
   t.append(el('div','fr',it.fr));
@@ -243,7 +229,6 @@ function row(it,canDel){
   if(it.en)t.append(el('div','en',it.en));
   if(it.audio||recs[it.id])t.append(el('div','tag','🔊 audio file'));
   r.append(b,t);
-  if(canDel){const x=el('button','sec ic','✕');x.onclick=async()=>{notes=notes.filter(n=>n.id!==it.id);delete recs[it.id];await del('notes',it.id);await del('rec',it.id);render()};r.append(x)}
   return r;
 }
 function noteCard(n){
@@ -268,7 +253,7 @@ function flat(){return selLessons().flatMap(l=>l.items.map(it=>({l,it})))}
 function view(){ // [[lesson, itemsToShow], ...]
   const f=flat(),part=grp==='all'?f:f.slice(+grp*gsz,(+grp+1)*gsz),m=new Map();
   part.forEach(({l,it})=>{if(!m.has(l))m.set(l,[]);m.get(l).push(it)});return [...m]}
-function saveF(){try{localStorage.setItem('fr-gsz',gsz);localStorage.setItem('fr-grp',grp);localStorage.setItem('fr-lsn',lsn)}catch(e){}}
+function saveF(){try{localStorage.setItem('fr-gsz',gsz);localStorage.setItem('fr-grp-'+sec,grp);localStorage.setItem('fr-lsn-'+sec,lsn)}catch(e){}}
 function fillGroups(){
   const nl=Math.ceil(lessons.length/20);
   const ok=lsn==='all'||(lsn[0]==='r'&&lessons.length>20&&+lsn.slice(1)<nl)||lessons.some(l=>String(l.id)===lsn);
@@ -288,11 +273,13 @@ $('gsz').onchange=()=>{gsz=+$('gsz').value;grp='all';saveF();render()};
 $('lsn').onchange=()=>{lsn=$('lsn').value;grp='all';saveF();render()};
 $('grp').onchange=()=>{grp=$('grp').value;saveF();render()};
 function render(){
+  lessons=allL[sec]||[];
+  const sb=$('secbar');sb.innerHTML='';
+  SECTIONS.forEach(S=>{const n=(allL[S.id]||[]).length,b=el('button',S.id===sec?'on':'',S.name);if(n)b.append(el('small','',String(n)));
+    b.onclick=()=>{if(sec===S.id)return;stopAll();sec=S.id;try{localStorage.setItem('fr-sec',sec)}catch(e){}loadF();render()};sb.append(b)});
   fillGroups();
-  $('tLessons').hidden=tab!=='lessons';$('tNotes').hidden=tab!=='notes';
-  document.querySelectorAll('.tabs button').forEach(b=>b.className=b.dataset.t===tab?'on':'');
-  const L=$('lessons');L.innerHTML='';
-  if(!lessons.length)L.append(el('p','note','No lessons found. Check data/lessons/lesson-1.json.'));
+    const L=$('lessons');L.innerHTML='';
+  {const S=SECTIONS.find(x=>x.id===sec);if(!lessons.length)L.append(el('p','note','No lessons in "'+S.name+'" yet. Add '+S.dir+'/lesson-1.json.'))}
   const V=view();
   if(grp==='all')selLessons().forEach(l=>{if(!l.items.length&&l.notes.length)V.push([l,[]])});
   V.sort((a,b)=>lessons.indexOf(a[0])-lessons.indexOf(b[0]));
@@ -302,56 +289,8 @@ function render(){
     const sm=el('summary','',l.title);sm.append(el('span','cnt',(items.length?wt:'')+(items.length&&nn?' · ':'')+(nn?nn+(nn>1?' notes':' note'):'')));d.append(sm);
     if(items.length){const pb=el('button','sec','▶ Play these ('+items.length+')');pb.style.margin='10px 0 0';pb.onclick=()=>run(items);d.append(pb)}
     if(nn&&(!items.length||items[0]===l.items[0]))l.notes.forEach(n=>d.append(noteCard(n)));
-    items.forEach(it=>d.append(row(it,false)));L.append(d)});
-  const N=$('notes');N.innerHTML='';let last='';
-  if(!notes.length)N.append(el('p','note','No notes yet. Add your first word above.'));
-  [...notes].sort((a,b)=>b.ts-a.ts).forEach(it=>{
-    if(it.day!==last){last=it.day;N.append(el('div','day',new Date(it.day+'T12:00').toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long'})))}
-    N.append(row(it,true))});
+    items.forEach(it=>d.append(row(it)));L.append(d)});
 }
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()});
-
-// ---------- add note
-$('fr').addEventListener('input',()=>{const w=$('fr').value.trim().split(/\s+/)[0];$('lk').href=w?'https://en.wiktionary.org/wiki/'+encodeURIComponent(w.toLowerCase())+'#French':'https://en.wiktionary.org/wiki/Wiktionary:Main_Page'});
-$('save').onclick=async()=>{
-  const fr=$('fr').value.trim();if(!fr)return;
-  const ts=Date.now(),it={id:'n'+ts,ts,fr,ipa:$('ipa').value.trim(),bnph:$('bnph').value.trim(),enph:$('enph').value.trim(),bn:$('bn').value.trim(),en:$('en').value.trim(),day:new Date(ts).toISOString().slice(0,10)};
-  notes.unshift(it);await put('notes',it);
-  if(pend){recs[it.id]=pend;await put('rec',{id:it.id,blob:pend});pend=null}
-  ['fr','ipa','bnph','enph','bn','en'].forEach(k=>$(k).value='');
-  render();
-};
-
-// ---------- backup
-function b2d(b){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=()=>rej(r.error);r.readAsDataURL(b)})}
-function d2b(d){const i=d.indexOf(','),mime=d.slice(5,d.indexOf(';')),bin=atob(d.slice(i+1)),u=new Uint8Array(bin.length);for(let k=0;k<bin.length;k++)u[k]=bin.charCodeAt(k);return new Blob([u],{type:mime})}
-$('exp').onclick=async()=>{
-  try{
-    const out={v:2,notes:[],lessonRecs:{}};
-    for(const n of notes)out.notes.push({...n,audio:recs[n.id]?await b2d(recs[n.id]):null});
-    for(const k in recs)if(k[0]==='L')out.lessonRecs[k]=await b2d(recs[k]);
-    const a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:'application/json'}));
-    a.download='french-a1-backup-'+new Date().toISOString().slice(0,10)+'.json';document.body.append(a);a.click();a.remove();
-    try{localStorage.setItem('fr-lastbk',Date.now())}catch(e){}
-    $('bk').textContent='Backup downloaded ✓';
-  }catch(e){$('bk').textContent='Could not create the backup.'}
-};
-$('imp').onclick=()=>$('impf').click();
-$('impf').onchange=async()=>{
-  const f=$('impf').files[0];if(!f)return;
-  try{
-    const d=JSON.parse(await f.text());let n=0;
-    const list=d.notes||(d.items||[]).map(x=>({...x,id:'n'+x.id,ts:x.id}));
-    for(const x of list){if(!x.fr)continue;
-      const it={id:x.id,ts:x.ts||+String(x.id).slice(1),fr:x.fr,ipa:x.ipa||'',bnph:x.bnph||'',enph:x.enph||'',bn:x.bn||'',en:x.en||'',day:x.day||new Date().toISOString().slice(0,10)};
-      const i=notes.findIndex(o=>o.id===it.id);if(i>=0)notes[i]=it;else notes.push(it);
-      await put('notes',it);if(x.audio){recs[it.id]=d2b(x.audio);await put('rec',{id:it.id,blob:recs[it.id]})}n++}
-    for(const k in d.lessonRecs||{}){recs[k]=d2b(d.lessonRecs[k]);await put('rec',{id:k,blob:recs[k]});n++}
-    render();$('bk').textContent='Imported '+n+' item(s) ✓';
-  }catch(e){$('bk').textContent='That file could not be read.'}
-  $('impf').value='';
-};
-try{const t=localStorage.getItem('fr-lastbk');if(t)$('bk').textContent='Last backup: '+new Date(+t).toLocaleDateString()+'. Tip: back up once a week.'}catch(e){}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=voiceNote}
 voiceNote();
 load();

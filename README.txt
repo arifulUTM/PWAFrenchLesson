@@ -3,8 +3,12 @@ MON FRANÇAIS A1 - PWA
 
 FILES
   index.html, sw.js, manifest.webmanifest, icons/   the app (don't need to touch)
-  data/lessons/lesson-1.json                        Lesson 1
-  data/lessons/lesson-2.json, lesson-3.json ...     YOUR NEXT LESSONS (you add these)
+  THREE SECTIONS, each with its own folder and its own lesson numbers:
+  data/class/lesson-1.json, lesson-2.json ...       CLASS  (your language class)   - empty, ready for you
+  data/book/lesson-1.json,  lesson-2.json ...       BOOK   (lessons from a book)   - empty, ready for you
+  data/other/lesson-1.json ... lesson-7.json        OTHER  (your first lessons 1-7, moved here)
+  Each of class/ and book/ has a _template file: copy it and rename it lesson-1.json.
+  Files starting with _ are ignored by the app.
 
 1) PUT IT ONLINE (free, needs https)
   Netlify : app.netlify.com/drop -> drag this whole folder in.
@@ -13,9 +17,10 @@ FILES
 
 2) ADD A NEW LESSON (loads automatically)
   - Make a file named exactly:  lesson-2.json   (then lesson-3.json, lesson-4.json ...)
-  - Put it in the folder:       data/lessons/
+  - Put it in the folder of the section it belongs to: data/class/  or  data/book/  or  data/other/
+  - Numbering starts again at 1 in every section (Class lesson 1, Book lesson 1, Other lesson 1 ...).
   - Upload it. Open the app online once: the new lesson appears by itself.
-  - Numbers must be in order with no gaps (the app stops after 3 missing numbers in a row).
+  - Numbers must be in order with no gaps (the app stops after 3 missing numbers in a row, per section).
   - Nothing else to edit. No index file.
 
   Inside each lesson file:
@@ -42,10 +47,7 @@ FILES
   Works only for items that have an "audio" file in the lesson JSON.
   The phone's built-in voice usually stops when the screen locks.
 
-5) BACKUP
-  My notes tab > Export backup (your notes).
-
-6) MANY LESSONS / MANY WORDS
+5) MANY LESSONS / MANY WORDS
   The filter appears once you have more than 10 words. Lessons tab:
     Lesson          : All lessons, or one lesson (Lessons 1-20 ranges appear when you have 20+ lessons)
     Words per group : 10 / 20 / 50
@@ -53,12 +55,12 @@ FILES
   Example: Lesson 2 with 121 words -> choose Lesson 2, then Words 1-20, 21-40 ...
   Play all plays only what is currently shown. Your choice is remembered.
 
-7) SAY BANGLA / ENGLISH MEANING
+6) SAY BANGLA / ENGLISH MEANING
   Tick 'Say: French / বাংলা / English' above the play buttons. Order: French, then Bangla, then English.
   Uses the phone's voices. Bangla needs a Bangla voice installed on the phone (Android: Settings >
   Text-to-speech > Google > Install voice data > Bangla). Spoken meanings usually stop when the screen locks.
 
-8) GRAMMAR / STUDY NOTES (not words)
+7) GRAMMAR / STUDY NOTES (not words)
   Add a "notes" list to any lesson file, next to (or instead of) "items":
   {
     "id": 7,
