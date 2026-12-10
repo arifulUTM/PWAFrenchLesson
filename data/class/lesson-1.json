@@ -1,0 +1,280 @@
+{
+ "id": 1,
+ "title": "Lesson 1 – Notes cours 16-9-26",
+ "date": "2026-09-16",
+ "notes": [
+  {
+   "title": "Je me présente – introducing myself",
+   "bn": "নিজের পরিচয় দিতে:\nJe m'appelle ... = আমার নাম ...\nJe suis ... = আমি ... (জাতীয়তা বা পরিচয়)\nঅনুচ্ছেদ: \"appelle\" শব্দের \"elle\" অংশ [ɛl] বলা হয়; শেষের -e উচ্চারিত হয় না। \"suis\" এর \"uis\" অংশ [ɥi]।",
+   "en": "To introduce yourself:\nJe m'appelle ... = My name is ...\nJe suis ... = I am ... (nationality or identity)\nSound: in \"appelle\" the \"elle\" is [ɛl] and the final -e is silent. In \"suis\" the \"uis\" is [ɥi].",
+   "examples": [
+    {
+     "fr": "Je me présente.",
+     "bn": "আমি নিজের পরিচয় দিচ্ছি।",
+     "en": "I introduce myself."
+    },
+    {
+     "fr": "Je m'appelle Karim.",
+     "bn": "আমার নাম করিম।",
+     "en": "My name is Karim."
+    },
+    {
+     "fr": "Je suis étudiant.",
+     "bn": "আমি ছাত্র।",
+     "en": "I am a student."
+    }
+   ]
+  },
+  {
+   "title": "La nationalité – masculine and feminine endings",
+   "bn": "Je suis ... এর পরে জাতীয়তা বলা হয়। পুরুষ (♂) ও মহিলা (♀) এর শেষ অংশ আলাদা:\n-ais [ɛ]  →  -aise [ɛz]\n-ois [wa]  →  -oise [waz]\n-ien [jɛ̃]  →  -ienne [jɛn]\n-ian [jɑ̃]  →  -iane [jan]\nপুরুষের রূপে শেষের অক্ষর (s, n) উচ্চারিত হয় না। মহিলার রূপে z বা n এর শব্দ শোনা যায়।",
+   "en": "After Je suis ... you say your nationality. The ending changes for a man (♂) and a woman (♀):\n-ais [ɛ]  →  -aise [ɛz]\n-ois [wa]  →  -oise [waz]\n-ien [jɛ̃]  →  -ienne [jɛn]\n-ian [jɑ̃]  →  -iane [jan]\nIn the masculine form the last letter is silent. In the feminine form you hear the z or n sound.",
+   "examples": [
+    {
+     "fr": "Je suis français. / Je suis française.",
+     "bn": "আমি ফরাসি (পুরুষ / মহিলা)।",
+     "en": "I am French (man / woman)."
+    },
+    {
+     "fr": "Je suis chinois. / Je suis chinoise.",
+     "bn": "আমি চীনা (পুরুষ / মহিলা)।",
+     "en": "I am Chinese (man / woman)."
+    },
+    {
+     "fr": "Je suis iranien. / Je suis iranienne.",
+     "bn": "আমি ইরানি (পুরুষ / মহিলা)।",
+     "en": "I am Iranian (man / woman)."
+    },
+    {
+     "fr": "Je suis nigérian. / Je suis nigériane.",
+     "bn": "আমি নাইজেরীয় (পুরুষ / মহিলা)।",
+     "en": "I am Nigerian (man / woman)."
+    },
+    {
+     "fr": "Je suis pakistanais. / Je suis pakistanaise.",
+     "bn": "আমি পাকিস্তানি (পুরুষ / মহিলা)।",
+     "en": "I am Pakistani (man / woman)."
+    },
+    {
+     "fr": "Je suis bangladais. / Je suis bangladaise.",
+     "bn": "আমি বাংলাদেশি (পুরুষ / মহিলা)।",
+     "en": "I am Bangladeshi (man / woman)."
+    }
+   ]
+  },
+  {
+   "title": "Je suis en ... / C'est difficile, c'est facile",
+   "bn": "Je suis en ... = আমি ...-তে আছি (যেমন en France)। \"en\" এর উচ্চারণ [ɑ̃]।\nC'est difficile / compliqué = এটা কঠিন / জটিল।\nC'est facile = এটা সহজ। (≠ মানে উল্টো অর্থ)\nSound: \"C'est\" = [sɛ], \"com\" in compliqué = [kɔ̃]।",
+   "en": "Je suis en ... = I am in ... (for example en France). \"en\" is pronounced [ɑ̃].\nC'est difficile / compliqué = It is difficult / complicated.\nC'est facile = It is easy. (≠ means the opposite)\nSound: \"C'est\" = [sɛ], \"com\" in compliqué = [kɔ̃].",
+   "examples": [
+    {
+     "fr": "Je suis en France.",
+     "bn": "আমি ফ্রান্সে আছি।",
+     "en": "I am in France."
+    },
+    {
+     "fr": "C'est difficile.",
+     "bn": "এটা কঠিন।",
+     "en": "It is difficult."
+    },
+    {
+     "fr": "C'est compliqué.",
+     "bn": "এটা জটিল।",
+     "en": "It is complicated."
+    },
+    {
+     "fr": "C'est facile.",
+     "bn": "এটা সহজ।",
+     "en": "It is easy."
+    }
+   ]
+  },
+  {
+   "title": "Votre pays ? – asking about the country",
+   "bn": "Votre pays ? = আপনার দেশ (কোনটি)? উত্তরে বলুন: Moi, c'est ... + দেশের নাম। দেশের আগে le / la / l' বসে। \"pays\" উচ্চারণ [pe.i]।",
+   "en": "Votre pays ? = Your country? Answer with: Moi, c'est ... + the country. Countries take le / la / l' in front. \"pays\" is pronounced [pe.i].",
+   "examples": [
+    {
+     "fr": "Votre pays ?",
+     "bn": "আপনার দেশ কোনটি?",
+     "en": "Your country?"
+    },
+    {
+     "fr": "Moi, c'est la France.",
+     "bn": "আমার দেশ ফ্রান্স।",
+     "en": "For me, it's France."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "fr": "Je me présente.",
+   "ipa": "/ʒə mə pʁe.zɑ̃t/",
+   "bnph": "জ মো প্রেজঁত",
+   "enph": "zhuh muh pray-ZAHNT",
+   "bn": "আমি নিজের পরিচয় দিচ্ছি।",
+   "en": "I introduce myself."
+  },
+  {
+   "fr": "Je m'appelle ...",
+   "ipa": "/ʒə ma.pɛl/",
+   "bnph": "জ মাপেল",
+   "enph": "zhuh ma-PEL",
+   "bn": "আমার নাম ...",
+   "en": "My name is ..."
+  },
+  {
+   "fr": "Je suis ...",
+   "ipa": "/ʒə sɥi/",
+   "bnph": "জ স্যুই",
+   "enph": "zhuh SWEE",
+   "bn": "আমি ...",
+   "en": "I am ..."
+  },
+  {
+   "fr": "la nationalité",
+   "ipa": "/la na.sjɔ.na.li.te/",
+   "bnph": "লা নাসিয়োনালিতে",
+   "enph": "la na-syo-na-lee-TAY",
+   "bn": "জাতীয়তা",
+   "en": "nationality"
+  },
+  {
+   "fr": "C'est ...",
+   "ipa": "/sɛ/",
+   "bnph": "সে",
+   "enph": "say",
+   "bn": "এটা ...",
+   "en": "It is ..."
+  },
+  {
+   "fr": "Je suis en ...",
+   "ipa": "/ʒə sɥi ɑ̃/",
+   "bnph": "জ স্যুই আঁ",
+   "enph": "zhuh swee AHN",
+   "bn": "আমি ...-তে আছি",
+   "en": "I am in ..."
+  },
+  {
+   "fr": "C'est difficile.",
+   "ipa": "/sɛ di.fi.sil/",
+   "bnph": "সে দিফিসিল",
+   "enph": "say dee-fee-SEEL",
+   "bn": "এটা কঠিন।",
+   "en": "It is difficult."
+  },
+  {
+   "fr": "C'est compliqué.",
+   "ipa": "/sɛ kɔ̃.pli.ke/",
+   "bnph": "সে কঁপ্লিকে",
+   "enph": "say kohn-plee-KAY",
+   "bn": "এটা জটিল।",
+   "en": "It is complicated."
+  },
+  {
+   "fr": "C'est facile.",
+   "ipa": "/sɛ fa.sil/",
+   "bnph": "সে ফাসিল",
+   "enph": "say fa-SEEL",
+   "bn": "এটা সহজ।",
+   "en": "It is easy."
+  },
+  {
+   "fr": "Votre pays ?",
+   "ipa": "/vɔtʁ pe.i/",
+   "bnph": "ভত্র পেই",
+   "enph": "votr pay-EE",
+   "bn": "আপনার দেশ?",
+   "en": "Your country?"
+  },
+  {
+   "fr": "Moi, c'est la France.",
+   "ipa": "/mwa sɛ la fʁɑ̃s/",
+   "bnph": "মোয়া সে লা ফ্রঁস",
+   "enph": "mwa say la FRAHNSS",
+   "bn": "আমার দেশ ফ্রান্স।",
+   "en": "For me, it's France."
+  },
+  {
+   "fr": "la France",
+   "ipa": "/la fʁɑ̃s/",
+   "bnph": "লা ফ্রঁস",
+   "enph": "la FRAHNSS",
+   "bn": "ফ্রান্স",
+   "en": "France"
+  },
+  {
+   "fr": "le Nigéria",
+   "ipa": "/lə ni.ʒe.ʁja/",
+   "bnph": "ল নিজেরিয়া",
+   "enph": "luh nee-zhay-ree-AH",
+   "bn": "নাইজেরিয়া",
+   "en": "Nigeria"
+  },
+  {
+   "fr": "l'Iran",
+   "ipa": "/li.ʁɑ̃/",
+   "bnph": "লিরঁ",
+   "enph": "lee-RAHN",
+   "bn": "ইরান",
+   "en": "Iran"
+  },
+  {
+   "fr": "le Bangladesh",
+   "ipa": "/lə bɑ̃.gla.dɛʃ/",
+   "bnph": "ল বঁগ্লাদেশ",
+   "enph": "luh bahn-gla-DESH",
+   "bn": "বাংলাদেশ",
+   "en": "Bangladesh"
+  },
+  {
+   "fr": "le Pakistan",
+   "ipa": "/lə pa.kis.tɑ̃/",
+   "bnph": "ল পাকিস্তঁ",
+   "enph": "luh pa-kee-STAHN",
+   "bn": "পাকিস্তান",
+   "en": "Pakistan"
+  },
+  {
+   "fr": "la Turquie",
+   "ipa": "/la tyʁ.ki/",
+   "bnph": "লা ত্যুর্কি",
+   "enph": "la tuur-KEE",
+   "bn": "তুরস্ক",
+   "en": "Turkey"
+  },
+  {
+   "fr": "le Vietnam",
+   "ipa": "/lə vjɛt.nam/",
+   "bnph": "ল ভিয়েত্নাম",
+   "enph": "luh vyet-NAM",
+   "bn": "ভিয়েতনাম",
+   "en": "Vietnam"
+  },
+  {
+   "fr": "la Chine",
+   "ipa": "/la ʃin/",
+   "bnph": "লা শিন",
+   "enph": "la SHEEN",
+   "bn": "চীন",
+   "en": "China"
+  },
+  {
+   "fr": "Madagascar",
+   "ipa": "/ma.da.ɡas.kaʁ/",
+   "bnph": "মাদাগাস্কার",
+   "enph": "ma-da-gas-KAR",
+   "bn": "মাদাগাস্কার",
+   "en": "Madagascar"
+  },
+  {
+   "fr": "le Népal",
+   "ipa": "/lə ne.pal/",
+   "bnph": "ল নেপাল",
+   "enph": "luh nay-PAL",
+   "bn": "নেপাল",
+   "en": "Nepal"
+  }
+ ]
+}
