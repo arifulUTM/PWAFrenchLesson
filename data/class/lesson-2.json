@@ -10,21 +10,33 @@
    "examples": [
     {
      "fr": "À tes souhaits !",
+     "ipa": "/a te swɛ/",
+     "bnph": "আ তে সুয়ে",
+     "enph": "ah tay SWAY",
      "bn": "(হাঁচির পর – informal) সুস্থ থাকো!",
      "en": "Bless you! (informal)"
     },
     {
      "fr": "À vos souhaits !",
+     "ipa": "/a vo swɛ/",
+     "bnph": "আ ভো সুয়ে",
+     "enph": "ah voh SWAY",
      "bn": "(হাঁচির পর – formel) সুস্থ থাকুন!",
      "en": "Bless you! (formal)"
     },
     {
      "fr": "Merci !",
+     "ipa": "/mɛʁ.si/",
+     "bnph": "মের্সি",
+     "enph": "mair-SEE",
      "bn": "ধন্যবাদ!",
      "en": "Thank you!"
     },
     {
      "fr": "De rien.",
+     "ipa": "/də ʁjɛ̃/",
+     "bnph": "দ্য রিয়াঁ",
+     "enph": "duh ree-AN",
      "bn": "কিছু না।",
      "en": "You're welcome."
     }
@@ -37,11 +49,17 @@
    "examples": [
     {
      "fr": "Excusez-moi !",
+     "ipa": "/ɛk.sky.ze mwa/",
+     "bnph": "এক্স্ক্যুজে ময়া",
+     "enph": "ek-skew-zay MWA",
      "bn": "মাফ করবেন! (formel)",
      "en": "Excuse me! (formal)"
     },
     {
      "fr": "Excuse-moi !",
+     "ipa": "/ɛk.skyz mwa/",
+     "bnph": "এক্স্ক্যুজ ময়া",
+     "enph": "ek-SKEWZ mwa",
      "bn": "মাফ করো! (informal)",
      "en": "Excuse me! (informal)"
     }
@@ -54,31 +72,49 @@
    "examples": [
     {
      "fr": "Je m'appelle ...",
+     "ipa": "/ʒə ma.pɛl/",
+     "bnph": "জ মাপেল",
+     "enph": "zhuh ma-PEL",
      "bn": "আমার নাম ...",
      "en": "My name is ..."
     },
     {
      "fr": "Je suis ...",
+     "ipa": "/ʒə sɥi/",
+     "bnph": "জ স্যুই",
+     "enph": "zhuh SWEE",
      "bn": "আমি ... (জাতীয়তা)",
      "en": "I am ... (nationality)"
     },
     {
      "fr": "Je suis en ...",
+     "ipa": "/ʒə sɥi ɑ̃/",
+     "bnph": "জ স্যুই আঁ",
+     "enph": "zhuh swee AHN",
      "bn": "আমি ... বিষয়ে পড়ি।",
      "en": "I am in ... (field of study)."
     },
     {
      "fr": "Je suis étudiant.",
+     "ipa": "/ʒə sɥi e.ty.djɑ̃/",
+     "bnph": "জ স্যুই এত্যুদিয়াঁ",
+     "enph": "zhuh swee ay-tew-DYAHN",
      "bn": "আমি ছাত্র।",
      "en": "I am a student (man)."
     },
     {
      "fr": "Je suis étudiante.",
+     "ipa": "/ʒə sɥi e.ty.djɑ̃t/",
+     "bnph": "জ স্যুই এত্যুদিয়াঁত",
+     "enph": "zhuh swee ay-tew-DYAHNT",
      "bn": "আমি ছাত্রী।",
      "en": "I am a student (woman)."
     },
     {
      "fr": "Je suis étudiant à l'Université Jean Monnet.",
+     "ipa": "/ʒə sɥi.z‿e.ty.djɑ̃ a ly.ni.vɛʁ.si.te ʒɑ̃ mɔ.nɛ/",
+     "bnph": "জ স্যুই জেত্যুদিয়াঁ আ ল্যুনিভের্সিতে জঁ মনে",
+     "enph": "zhuh swee zay-tew-DYAHN ah lew-nee-vair-see-TAY zhahn moh-NAY",
      "bn": "আমি জঁ মনে বিশ্ববিদ্যালয়ের ছাত্র।",
      "en": "I am a student at Jean Monnet University."
     }
@@ -91,26 +127,41 @@
    "examples": [
     {
      "fr": "Mon pays, c'est l'Inde.",
+     "ipa": "/mɔ̃ pe.i sɛ lɛ̃d/",
+     "bnph": "মঁ পেই সে ল্যাঁদ",
+     "enph": "mohn pay-EE say lan(d)",
      "bn": "আমার দেশ ভারত।",
      "en": "My country is India."
     },
     {
      "fr": "Mon pays, c'est le Japon.",
+     "ipa": "/mɔ̃ pe.i sɛ lə ʒa.pɔ̃/",
+     "bnph": "মঁ পেই সে ল জাপঁ",
+     "enph": "mohn pay-EE say luh zha-POHN",
      "bn": "আমার দেশ জাপান।",
      "en": "My country is Japan."
     },
     {
      "fr": "Mon pays, c'est les États-Unis.",
+     "ipa": "/mɔ̃ pe.i sɛ le.z‿e.ta.zy.ni/",
+     "bnph": "মঁ পেই সে লেজেতাজ্যুনি",
+     "enph": "mohn pay-EE say lay-zay-ta-zew-NEE",
      "bn": "আমার দেশ যুক্তরাষ্ট্র।",
      "en": "My country is the United States."
     },
     {
      "fr": "Mon pays, c'est l'Éthiopie.",
+     "ipa": "/mɔ̃ pe.i sɛ le.tjɔ.pi/",
+     "bnph": "মঁ পেই সে লেতিয়পি",
+     "enph": "mohn pay-EE say lay-tyo-PEE",
      "bn": "আমার দেশ ইথিওপিয়া।",
      "en": "My country is Ethiopia."
     },
     {
      "fr": "Mon pays, c'est le Yémen.",
+     "ipa": "/mɔ̃ pe.i sɛ lə je.mɛn/",
+     "bnph": "মঁ পেই সে ল ইয়েমেন",
+     "enph": "mohn pay-EE say luh yay-MEN",
      "bn": "আমার দেশ ইয়েমেন।",
      "en": "My country is Yemen."
     }
@@ -123,16 +174,25 @@
    "examples": [
     {
      "fr": "Je parle français et anglais.",
+     "ipa": "/ʒə paʁl fʁɑ̃.sɛ e ɑ̃.ɡlɛ/",
+     "bnph": "জ পার্ল ফ্রঁসে এ আঁগ্লে",
+     "enph": "zhuh parl frahn-SAY ay ahn-GLAY",
      "bn": "আমি ফরাসি ও ইংরেজি বলি।",
      "en": "I speak French and English."
     },
     {
      "fr": "Je parle vietnamien.",
+     "ipa": "/ʒə paʁl vjɛt.na.mjɛ̃/",
+     "bnph": "জ পার্ল ভিয়েতনামিয়াঁ",
+     "enph": "zhuh parl vyet-na-MYAN",
      "bn": "আমি ভিয়েতনামি বলি।",
      "en": "I speak Vietnamese."
     },
     {
      "fr": "Je parle turc.",
+     "ipa": "/ʒə paʁl tyʁk/",
+     "bnph": "জ পার্ল ত্যুর্ক",
+     "enph": "zhuh parl TEWRK",
      "bn": "আমি তুর্কি বলি।",
      "en": "I speak Turkish."
     }
@@ -145,16 +205,25 @@
    "examples": [
     {
      "fr": "l'université",
+     "ipa": "/ly.ni.vɛʁ.si.te/",
+     "bnph": "ল্যুনিভের্সিতে",
+     "enph": "lew-nee-vair-see-TAY",
      "bn": "বিশ্ববিদ্যালয়",
      "en": "the university"
     },
     {
      "fr": "l'étudiante",
+     "ipa": "/le.ty.djɑ̃t/",
+     "bnph": "লেত্যুদিয়াঁত",
+     "enph": "lay-tew-DYAHNT",
      "bn": "ছাত্রী",
      "en": "the student (woman)"
     },
     {
      "fr": "l'étudiant",
+     "ipa": "/le.ty.djɑ̃/",
+     "bnph": "লেত্যুদিয়াঁ",
+     "enph": "lay-tew-DYAHN",
      "bn": "ছাত্র",
      "en": "the student (man)"
     }
@@ -167,16 +236,25 @@
    "examples": [
     {
      "fr": "Je (ne) comprends pas.",
+     "ipa": "/ʒə (nə) kɔ̃.pʁɑ̃ pa/",
+     "bnph": "জ (ন) কঁপ্রঁ পা",
+     "enph": "zhuh (nuh) kohn-PRAHN pa",
      "bn": "আমি বুঝি না।",
      "en": "I don't understand."
     },
     {
      "fr": "Je (ne) m'appelle pas Karim.",
+     "ipa": "/ʒə (nə) ma.pɛl pa ka.ʁim/",
+     "bnph": "জ (ন) মাপেল পা কারিম",
+     "enph": "zhuh (nuh) ma-PEL pa ka-REEM",
      "bn": "আমার নাম করিম না।",
      "en": "My name is not Karim."
     },
     {
      "fr": "Je (ne) comprends pas le français.",
+     "ipa": "/ʒə (nə) kɔ̃.pʁɑ̃ pa lə fʁɑ̃.sɛ/",
+     "bnph": "জ (ন) কঁপ্রঁ পা ল ফ্রঁসে",
+     "enph": "zhuh (nuh) kohn-PRAHN pa luh frahn-SAY",
      "bn": "আমি ফরাসি বুঝি না।",
      "en": "I don't understand French."
     }

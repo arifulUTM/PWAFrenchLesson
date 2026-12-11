@@ -71,12 +71,14 @@ FILES
         "bn": "বাংলা ব্যাখ্যা (new line = \\n)",
         "en": "English explanation",
         "examples": [
-          { "fr": "Je suis etudiant.", "bn": "আমি ছাত্র।", "en": "I am a student." }
+          { "fr": "Je suis etudiant.", "ipa": "/ʒə sɥi e.ty.djɑ̃/", "bnph": "জ স্যুই এত্যুদিয়াঁ", "enph": "zhuh swee ay-tew-DYAHN", "bn": "আমি ছাত্র।", "en": "I am a student." }
         ]
       }
     ],
     "items": [ ...words, optional... ]
   }
   - title, bn, en, examples are all optional. Each example has a play button (French voice).
+  - Each example can also have "ipa", "bnph" (Bangla pronunciation) and "enph" (English pronunciation),
+    shown under the French sentence, the same as for words.
   - Notes show at the top of their lesson. They are NOT included in Play all or word counts.
   - A lesson can have only notes (no "items").

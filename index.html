@@ -280,6 +280,8 @@ function noteCard(n){
     n.examples.forEach((ex,i)=>{const r=el('div','ex'),t=el('div','t');
       const b=el('button','sec ic','▶');b.onclick=()=>{stopAll();playOne({id:'x'+i,fr:ex.fr,en:ex.en,bn:ex.bn})};
       t.append(el('div','fr',ex.fr));
+      if(ex.ipa)t.append(el('div','ipa',ex.ipa));
+      const eph=[ex.bnph,ex.enph].filter(Boolean).join('  ·  ');if(eph){const x=el('div','ph',eph);x.lang='bn';t.append(x)}
       if(ex.bn){const x=el('div','bn',ex.bn);x.lang='bn';t.append(x)}
       if(ex.en)t.append(el('div','en',ex.en));
       r.append(b,t);w.append(r)});

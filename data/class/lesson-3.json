@@ -10,21 +10,33 @@
    "examples": [
     {
      "fr": "Salut !",
+     "ipa": "/sa.ly/",
+     "bnph": "সালু",
+     "enph": "sa-LEW",
      "bn": "হ্যালো! (informal)",
      "en": "Hi! (informal)"
     },
     {
      "fr": "Et toi ?",
+     "ipa": "/e twa/",
+     "bnph": "এ তোয়া",
+     "enph": "ay TWA",
      "bn": "আর তুমি?",
      "en": "And you?"
     },
     {
      "fr": "Je suis en arts.",
+     "ipa": "/ʒə sɥi ɑ̃.n‿aʁ/",
+     "bnph": "জ স্যুই আঁ আর",
+     "enph": "zhuh swee ahn-AR",
      "bn": "আমি আর্টস পড়ি।",
      "en": "I study arts."
     },
     {
      "fr": "Je suis en droit.",
+     "ipa": "/ʒə sɥi ɑ̃ dʁwa/",
+     "bnph": "জ স্যুই আঁ দ্রোয়া",
+     "enph": "zhuh swee ahn DRWA",
      "bn": "আমি আইন পড়ি।",
      "en": "I study law."
     }
@@ -37,21 +49,33 @@
    "examples": [
     {
      "fr": "Nao est chinoise.",
+     "ipa": "/na.o ɛ ʃi.nwaz/",
+     "bnph": "নাও এ শিনোয়াজ",
+     "enph": "na-oh eh shee-NWAHZ",
      "bn": "নাও চীনা।",
      "en": "Nao is Chinese."
     },
     {
      "fr": "Elle n'est pas japonaise.",
+     "ipa": "/ɛl nɛ pa ʒa.pɔ.nɛz/",
+     "bnph": "এল নে পা জাপোনেজ",
+     "enph": "el neh pa zha-po-NEZ",
      "bn": "সে (মহিলা) জাপানি নয়।",
      "en": "She is not Japanese."
     },
     {
      "fr": "Shun est anglais.",
+     "ipa": "/ʃun ɛt‿ɑ̃.ɡlɛ/",
+     "bnph": "শুন এত আঁগ্লে",
+     "enph": "shoon eh-tahn-GLAY",
      "bn": "শুন ইংরেজ।",
      "en": "Shun is English."
     },
     {
      "fr": "Il n'est pas français.",
+     "ipa": "/il nɛ pa fʁɑ̃.sɛ/",
+     "bnph": "ইল নে পা ফ্রঁসে",
+     "enph": "eel neh pa frahn-SAY",
      "bn": "সে (পুরুষ) ফরাসি নয়।",
      "en": "He is not French."
     }
@@ -64,26 +88,41 @@
    "examples": [
     {
      "fr": "Je suis française.",
+     "ipa": "/ʒə sɥi fʁɑ̃.sɛz/",
+     "bnph": "জ স্যুই ফ্রঁসেজ",
+     "enph": "zhuh swee frahn-SEZ",
      "bn": "আমি ফরাসি (মহিলা)।",
      "en": "I am French (woman)."
     },
     {
      "fr": "Il est ...",
+     "ipa": "/il ɛ/",
+     "bnph": "ইল এ",
+     "enph": "eel EH",
      "bn": "সে (পুরুষ) ...",
      "en": "He is ..."
     },
     {
      "fr": "Elle est ...",
+     "ipa": "/ɛl ɛ/",
+     "bnph": "এল এ",
+     "enph": "el EH",
      "bn": "সে (মহিলা) ...",
      "en": "She is ..."
     },
     {
      "fr": "Abeselom est ...",
+     "ipa": "/a.be.se.lɔm ɛ/",
+     "bnph": "আবেসেলম এ",
+     "enph": "a-beh-seh-LOM eh",
      "bn": "আবেসেলম ...",
      "en": "Abeselom is ..."
     },
     {
      "fr": "Zeynep est ...",
+     "ipa": "/zɛ.nɛp ɛ/",
+     "bnph": "জেনেপ এ",
+     "enph": "zeh-NEP eh",
      "bn": "জেইনেপ ...",
      "en": "Zeynep is ..."
     }
@@ -96,11 +135,17 @@
    "examples": [
     {
      "fr": "Y, i grec",
+     "ipa": "/i.ɡʁɛk/",
+     "bnph": "ইগ্রেক",
+     "enph": "ee-GREK",
      "bn": "Y অক্ষরের নাম",
      "en": "the letter Y"
     },
     {
      "fr": "W, double V",
+     "ipa": "/du.bl.ve/",
+     "bnph": "দুবলভে",
+     "enph": "doo-bluh-VAY",
      "bn": "W অক্ষরের নাম",
      "en": "the letter W"
     }
@@ -113,16 +158,25 @@
    "examples": [
     {
      "fr": "ou",
+     "ipa": "/u/",
+     "bnph": "উ",
+     "enph": "oo",
      "bn": "[u] – ঠোঁট ছোট গোল",
      "en": "[u] – small round lips"
     },
     {
      "fr": "u",
+     "ipa": "/y/",
+     "bnph": "ইউ (ঠোঁট গোল করে ই)",
+     "enph": "ew (say ee, round lips)",
      "bn": "[y] – ঠোঁট গোল, জিভ সামনে",
      "en": "[y] – round lips, tongue forward"
     },
     {
      "fr": "i",
+     "ipa": "/i/",
+     "bnph": "ই",
+     "enph": "ee",
      "bn": "[i] – ঠোঁট চওড়া",
      "en": "[i] – wide lips"
     }
@@ -135,11 +189,17 @@
    "examples": [
     {
      "fr": "Dans quel prénom entendez-vous cette lettre ?",
+     "ipa": "/dɑ̃ kɛl pʁe.nɔ̃ ɑ̃.tɑ̃.de vu sɛt lɛtʁ/",
+     "bnph": "দাঁ কেল প্রেনঁ আঁতঁদে ভু সেত লেত্র",
+     "enph": "dahn kel pray-NOHN ahn-tahn-day VOO set LETR",
      "bn": "কোন নামে এই অক্ষরটি শোনা যায়?",
      "en": "In which first name do you hear this letter?"
     },
     {
      "fr": "Xavier",
+     "ipa": "/ɡza.vje/",
+     "bnph": "গজাভিয়ে",
+     "enph": "gza-vee-AY",
      "bn": "জাভিয়ে (নাম)",
      "en": "Xavier (name)"
     }

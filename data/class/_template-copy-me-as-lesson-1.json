@@ -4,7 +4,7 @@
   "date": "2026-12-11",
   "notes": [
     { "title": "Optional study note", "bn": "বাংলা ব্যাখ্যা", "en": "English explanation",
-      "examples": [ { "fr": "Je suis etudiant.", "bn": "আমি ছাত্র।", "en": "I am a student." } ] }
+      "examples": [ { "fr": "Je suis etudiant.", "ipa": "/ʒə sɥi e.ty.djɑ̃/", "bnph": "জ স্যুই এত্যুদিয়াঁ", "enph": "zhuh swee ay-tew-DYAHN", "bn": "আমি ছাত্র।", "en": "I am a student." } ] }
   ],
   "items": [
     { "fr": "Bonjour", "ipa": "/bɔ̃.ʒuʁ/", "bnph": "বঁজুর", "enph": "bohn-ZHOOR", "bn": "নমস্কার", "en": "Hello" }

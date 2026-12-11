@@ -10,16 +10,25 @@
    "examples": [
     {
      "fr": "Je me présente.",
+     "ipa": "/ʒə mə pʁe.zɑ̃t/",
+     "bnph": "জ মো প্রেজঁত",
+     "enph": "zhuh muh pray-ZAHNT",
      "bn": "আমি নিজের পরিচয় দিচ্ছি।",
      "en": "I introduce myself."
     },
     {
      "fr": "Je m'appelle Karim.",
+     "ipa": "/ʒə ma.pɛl ka.ʁim/",
+     "bnph": "জ মাপেল কারিম",
+     "enph": "zhuh ma-PEL ka-REEM",
      "bn": "আমার নাম করিম।",
      "en": "My name is Karim."
     },
     {
      "fr": "Je suis étudiant.",
+     "ipa": "/ʒə sɥi e.ty.djɑ̃/",
+     "bnph": "জ স্যুই এত্যুদিয়াঁ",
+     "enph": "zhuh swee ay-tew-DYAHN",
      "bn": "আমি ছাত্র।",
      "en": "I am a student."
     }
@@ -32,31 +41,49 @@
    "examples": [
     {
      "fr": "Je suis français. / Je suis française.",
+     "ipa": "/ʒə sɥi fʁɑ̃.sɛ/ · /ʒə sɥi fʁɑ̃.sɛz/",
+     "bnph": "জ স্যুই ফ্রঁসে / জ স্যুই ফ্রঁসেজ",
+     "enph": "zhuh swee frahn-SAY / zhuh swee frahn-SEZ",
      "bn": "আমি ফরাসি (পুরুষ / মহিলা)।",
      "en": "I am French (man / woman)."
     },
     {
      "fr": "Je suis chinois. / Je suis chinoise.",
+     "ipa": "/ʒə sɥi ʃi.nwa/ · /ʒə sɥi ʃi.nwaz/",
+     "bnph": "জ স্যুই শিনোয়া / জ স্যুই শিনোয়াজ",
+     "enph": "zhuh swee shee-NWA / zhuh swee shee-NWAZ",
      "bn": "আমি চীনা (পুরুষ / মহিলা)।",
      "en": "I am Chinese (man / woman)."
     },
     {
      "fr": "Je suis iranien. / Je suis iranienne.",
+     "ipa": "/ʒə sɥi i.ʁa.njɛ̃/ · /ʒə sɥi i.ʁa.njɛn/",
+     "bnph": "জ স্যুই ইরানিয়াঁ / জ স্যুই ইরানিয়েন",
+     "enph": "zhuh swee ee-ra-NYAN / zhuh swee ee-ra-NYEN",
      "bn": "আমি ইরানি (পুরুষ / মহিলা)।",
      "en": "I am Iranian (man / woman)."
     },
     {
      "fr": "Je suis nigérian. / Je suis nigériane.",
+     "ipa": "/ʒə sɥi ni.ʒe.ʁjɛ̃/ · /ʒə sɥi ni.ʒe.ʁjan/",
+     "bnph": "জ স্যুই নিজেরিয়াঁ / জ স্যুই নিজেরিয়ান",
+     "enph": "zhuh swee nee-zhay-RYAN / zhuh swee nee-zhay-RYANN",
      "bn": "আমি নাইজেরীয় (পুরুষ / মহিলা)।",
      "en": "I am Nigerian (man / woman)."
     },
     {
      "fr": "Je suis pakistanais. / Je suis pakistanaise.",
+     "ipa": "/ʒə sɥi pa.kis.ta.nɛ/ · /ʒə sɥi pa.kis.ta.nɛz/",
+     "bnph": "জ স্যুই পাকিস্তানে / জ স্যুই পাকিস্তানেজ",
+     "enph": "zhuh swee pa-kee-sta-NAY / zhuh swee pa-kee-sta-NEZ",
      "bn": "আমি পাকিস্তানি (পুরুষ / মহিলা)।",
      "en": "I am Pakistani (man / woman)."
     },
     {
      "fr": "Je suis bangladais. / Je suis bangladaise.",
+     "ipa": "/ʒə sɥi bɑ̃.ɡla.dɛ/ · /ʒə sɥi bɑ̃.ɡla.dɛz/",
+     "bnph": "জ স্যুই বঁগ্লাদে / জ স্যুই বঁগ্লাদেজ",
+     "enph": "zhuh swee bahn-gla-DAY / zhuh swee bahn-gla-DEZ",
      "bn": "আমি বাংলাদেশি (পুরুষ / মহিলা)।",
      "en": "I am Bangladeshi (man / woman)."
     }
@@ -69,21 +96,33 @@
    "examples": [
     {
      "fr": "Je suis en France.",
+     "ipa": "/ʒə sɥi ɑ̃ fʁɑ̃s/",
+     "bnph": "জ স্যুই আঁ ফ্রঁস",
+     "enph": "zhuh swee ahn FRAHNSS",
      "bn": "আমি ফ্রান্সে আছি।",
      "en": "I am in France."
     },
     {
      "fr": "C'est difficile.",
+     "ipa": "/sɛ di.fi.sil/",
+     "bnph": "সে দিফিসিল",
+     "enph": "say dee-fee-SEEL",
      "bn": "এটা কঠিন।",
      "en": "It is difficult."
     },
     {
      "fr": "C'est compliqué.",
+     "ipa": "/sɛ kɔ̃.pli.ke/",
+     "bnph": "সে কঁপ্লিকে",
+     "enph": "say kohn-plee-KAY",
      "bn": "এটা জটিল।",
      "en": "It is complicated."
     },
     {
      "fr": "C'est facile.",
+     "ipa": "/sɛ fa.sil/",
+     "bnph": "সে ফাসিল",
+     "enph": "say fa-SEEL",
      "bn": "এটা সহজ।",
      "en": "It is easy."
     }
@@ -96,11 +135,17 @@
    "examples": [
     {
      "fr": "Votre pays ?",
+     "ipa": "/vɔtʁ pe.i/",
+     "bnph": "ভত্র পেই",
+     "enph": "votr pay-EE",
      "bn": "আপনার দেশ কোনটি?",
      "en": "Your country?"
     },
     {
      "fr": "Moi, c'est la France.",
+     "ipa": "/mwa sɛ la fʁɑ̃s/",
+     "bnph": "মোয়া সে লা ফ্রঁস",
+     "enph": "mwa say la FRAHNSS",
      "bn": "আমার দেশ ফ্রান্স।",
      "en": "For me, it's France."
     }
