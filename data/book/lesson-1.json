@@ -1,0 +1,692 @@
+{
+ "id": 1,
+ "title": "Lesson 1 – Salutations (Greetings)",
+ "date": "2026-12-21",
+ "notes": [
+  {
+   "title": "Unit goals (A1–A2)",
+   "bn": "এই ইউনিটে শিখবে: সম্ভাষণ; দিনের সময় ও বিশেষ উপলক্ষ অনুযায়ী সম্ভাষণ; শহরের কিছু জায়গা; খাবার ও পানীয়; লিঙ্গ ও বচন।",
+   "en": "In this unit: saying hello; greetings for times of day and special occasions; places in town; food and drink; gender and number.",
+   "examples": []
+  },
+  {
+   "title": "Hello and goodbye",
+   "bn": "ফ্রান্সে কথা শুরু হয় সম্ভাষণ দিয়ে, শেষ হয় বিদায় দিয়ে (ট্যাক্সি, দোকান, রেস্তোরাঁ)। বন্ধু ও আত্মীয়রা গালে ২, ৩ বা ৪টি bisous দেয়, অঞ্চলভেদে।\nMademoiselle এখন আর সরকারি কাগজে ব্যবহার হয় না।",
+   "en": "In France, conversations open with a greeting and close with a farewell (taxi, shop, restaurant). Friends and family may exchange 2, 3 or 4 bisous, depending on the region.\nMademoiselle is no longer used in official paperwork.",
+   "examples": []
+  },
+  {
+   "type": "insight",
+   "title": "Insight: Language – using names",
+   "bn": "কারও নাম জানা থাকলে (যেমন প্রতিবেশী) নাম ধরে সম্ভাষণ করা হয়; বইয়ে বলা হয়েছে পুরো নাম।\nনাম না জানলে: Madame, Monsieur বা Mademoiselle।\nশুধু first name: পরিবার ও ঘনিষ্ঠ বন্ধুদের জন্য।\nটিপস: বাস্তবে সাধারণত উপাধি + পদবি বলা হয়, যেমন Bonjour Madame Martin।",
+   "en": "If you know someone’s name, such as a neighbour’s, you use it: the book says the full name.\nIf you don’t: Madame, Monsieur or Mademoiselle.\nFirst names alone are usually for family and close friends.\nTip: in everyday French it is usually title + surname, as in Bonjour Madame Martin.",
+   "examples": [
+    {
+     "fr": "Bonjour Madame Martin !",
+     "ipa": "/bɔ̃.ʒuʁ ma.dam maʁ.tɛ̃/",
+     "bnph": "বঁজুর মাদাম মার্ত্যাঁ",
+     "enph": "bohn-ZHOOR ma-DAM mar-TAN",
+     "bn": "নমস্কার, মিসেস মার্তাঁ",
+     "en": "Hello, Mrs Martin!"
+    },
+    {
+     "fr": "Bonjour monsieur !",
+     "ipa": "/bɔ̃.ʒuʁ mə.sjø/",
+     "bnph": "বঁজুর মসিয়ো",
+     "enph": "bohn-ZHOOR muh-SYUH",
+     "bn": "নমস্কার, মহাশয়",
+     "en": "Hello! (to a man)"
+    },
+    {
+     "fr": "Salut Dominique !",
+     "ipa": "/sa.ly dɔ.mi.nik/",
+     "bnph": "সালু দোমিনিক",
+     "enph": "sa-LEW daw-mee-NEEK",
+     "bn": "এই যে দোমিনিক!",
+     "en": "Hi, Dominique!"
+    }
+   ]
+  },
+  {
+   "title": "Question a: someone says “bonjour”. What do you say?",
+   "bn": "উত্তর: Bonjour!",
+   "en": "Answer: Bonjour! (add monsieur or madame to be polite)",
+   "examples": [
+    {
+     "fr": "Bonjour !",
+     "ipa": "/bɔ̃.ʒuʁ/",
+     "bnph": "বঁজুর",
+     "enph": "bohn-ZHOOR",
+     "bn": "শুভ দিন / হ্যালো (দিনের বেলা)",
+     "en": "Hello! (daytime)"
+    }
+   ]
+  },
+  {
+   "title": "Question b: what are you doing when you say “bonne nuit”?",
+   "bn": "উত্তর: বিদায় নিচ্ছ, সাধারণত ঘুমাতে যাওয়ার আগে। এটা দেখা হলে বলা হয় না।",
+   "en": "Answer: you are saying goodbye for the night, usually before bed. It is not used to greet someone on arrival.",
+   "examples": [
+    {
+     "fr": "Bonne nuit !",
+     "ipa": "/bɔn nɥi/",
+     "bnph": "বন নুই",
+     "enph": "bun NWEE",
+     "bn": "শুভ রাত্রি",
+     "en": "Good night!"
+    }
+   ]
+  },
+  {
+   "title": "Exercise 01.02: answers",
+   "bn": "c = Good evening! (শুভ সন্ধ্যা)\nd = Good night! (শুভ রাত্রি)",
+   "en": "c: Good evening!\nd: Good night!",
+   "examples": [
+    {
+     "fr": "Bonsoir !",
+     "ipa": "/bɔ̃.swaʁ/",
+     "bnph": "বঁসোয়ার",
+     "enph": "bohn-SWAR",
+     "bn": "শুভ সন্ধ্যা",
+     "en": "Good evening!"
+    },
+    {
+     "fr": "Bonne nuit !",
+     "ipa": "/bɔn nɥi/",
+     "bnph": "বন নুই",
+     "enph": "bun NWEE",
+     "bn": "শুভ রাত্রি",
+     "en": "Good night!"
+    }
+   ]
+  },
+  {
+   "title": "Exercise: greet these people",
+   "bn": "a–e এর উত্তর নিচে। d: সুপারমার্কেটে ঢুকে বা ক্যাশে Bonjour বলাই স্বাভাবিক; Bon après-midi সাধারণত বিদায়ের সময় বলা হয়।",
+   "en": "Answers a–e are below. For d, Bonjour is the natural greeting at a till; Bon après-midi is mostly said when leaving.",
+   "examples": [
+    {
+     "fr": "Bonjour Madame Corre !",
+     "ipa": "/bɔ̃.ʒuʁ ma.dam kɔʁ/",
+     "bnph": "বঁজুর মাদাম কর",
+     "enph": "bohn-ZHOOR ma-DAM KOR",
+     "bn": "নমস্কার, মিসেস কর!",
+     "en": "a) Hello, Mrs Corre!"
+    },
+    {
+     "fr": "Au revoir Marie-Claire !",
+     "ipa": "/o ʁə.vwaʁ ma.ʁi klɛʁ/",
+     "bnph": "ও রভোয়ার মারি ক্লেয়ার",
+     "enph": "oh ruh-VWAR ma-ree KLEHR",
+     "bn": "বিদায়, মারি-ক্লেয়ার!",
+     "en": "b) Goodbye, Marie-Claire!"
+    },
+    {
+     "fr": "Bonne nuit Paul !",
+     "ipa": "/bɔn nɥi pɔl/",
+     "bnph": "বন নুই পল",
+     "enph": "bun NWEE POL",
+     "bn": "শুভ রাত্রি, পল!",
+     "en": "c) Good night, Paul!"
+    },
+    {
+     "fr": "Bonjour mademoiselle !",
+     "ipa": "/bɔ̃.ʒuʁ mad.mwa.zɛl/",
+     "bnph": "বঁজুর মাদমোয়াজেল",
+     "enph": "bohn-ZHOOR mad-mwa-ZEL",
+     "bn": "নমস্কার!",
+     "en": "d) Hello, miss! (young woman at the till)"
+    },
+    {
+     "fr": "À bientôt monsieur Jarre !",
+     "ipa": "/a bjɛ̃.to mə.sjø ʒaʁ/",
+     "bnph": "আ বিয়াঁতো মসিয়ো জার",
+     "enph": "a byan-TOH muh-SYUH ZHAR",
+     "bn": "শীঘ্রই দেখা হবে, মিস্টার জার!",
+     "en": "e) See you soon, Mr Jarre!"
+    }
+   ]
+  },
+  {
+   "title": "Exercise: match the greetings",
+   "bn": "a → 3\nb → 1\nc → 5\nd → 6\ne → 4\nf → 2",
+   "en": "a → 3 Have a good journey!\nb → 1 Have a good weekend!\nc → 5 Have a safe journey!\nd → 6 Have a good holiday!\ne → 4 Happy New Year!\nf → 2 Happy birthday!",
+   "examples": [
+    {
+     "fr": "Allez, bon voyage !",
+     "ipa": "/a.le bɔ̃ vwa.jaʒ/",
+     "bnph": "আলে, বঁ ভোয়াইয়াজ",
+     "enph": "a-LAY bohn vwa-YAZH",
+     "bn": "আচ্ছা, যাত্রা শুভ হোক!",
+     "en": "Have a good journey!"
+    },
+    {
+     "fr": "Bon week-end !",
+     "ipa": "/bɔ̃ wi.kɛnd/",
+     "bnph": "বঁ উইকেন্ড",
+     "enph": "bohn wee-KEND",
+     "bn": "সপ্তাহান্ত ভালো কাটুক!",
+     "en": "Have a good weekend!"
+    },
+    {
+     "fr": "Allez, bonne route !",
+     "ipa": "/a.le bɔn ʁut/",
+     "bnph": "আলে, বন রুত",
+     "enph": "a-LAY bun ROOT",
+     "bn": "আচ্ছা, সাবধানে যেও!",
+     "en": "Have a safe journey!"
+    },
+    {
+     "fr": "Bonnes vacances !",
+     "ipa": "/bɔn va.kɑ̃s/",
+     "bnph": "বন ভাকঁস",
+     "enph": "bun va-KAHNSS",
+     "bn": "ছুটি ভালো কাটুক!",
+     "en": "Have a good holiday!"
+    },
+    {
+     "fr": "Bonne année !",
+     "ipa": "/bɔn a.ne/",
+     "bnph": "বনানে",
+     "enph": "boh-na-NAY",
+     "bn": "শুভ নববর্ষ!",
+     "en": "Happy New Year!"
+    },
+    {
+     "fr": "Bon anniversaire !",
+     "ipa": "/bɔ.n‿a.ni.vɛʁ.sɛʁ/",
+     "bnph": "বনানিভেরসেয়ার",
+     "enph": "boh-na-nee-vehr-SEHR",
+     "bn": "শুভ জন্মদিন!",
+     "en": "Happy birthday!"
+    }
+   ]
+  },
+  {
+   "type": "insight",
+   "title": "Insight: Language – intonation",
+   "bn": "সম্ভাষণের সময় প্রতিটি শব্দ বা বাক্যাংশের শেষে গলা একটু উঁচু করো এবং শেষ syllable একটু টেনে বলো।",
+   "en": "When greeting, let your voice rise a little at the end and hold the last syllable slightly longer.",
+   "examples": [
+    {
+     "fr": "Bonjour !",
+     "ipa": "/bɔ̃.ʒuʁ/",
+     "bnph": "বঁজুর",
+     "enph": "bohn-ZHOOR",
+     "bn": "শুভ দিন / হ্যালো (দিনের বেলা)",
+     "en": "Hello! (daytime)"
+    },
+    {
+     "fr": "Au revoir !",
+     "ipa": "/o ʁə.vwaʁ/",
+     "bnph": "ও রভোয়ার",
+     "enph": "oh ruh-VWAR",
+     "bn": "বিদায়",
+     "en": "Goodbye!"
+    }
+   ]
+  },
+  {
+   "title": "À votre santé ! (toasts) – 01.05",
+   "bn": "দল বা আনুষ্ঠানিক: À votre santé / À la vôtre\nএকজন, ঘরোয়া: À ta santé / À la tienne\nসবখানে: Santé!",
+   "en": "Group or formal: À votre santé / À la vôtre\nOne person, informal: À ta santé / À la tienne\nAnywhere: Santé!",
+   "examples": [
+    {
+     "fr": "À votre santé !",
+     "ipa": "/a vɔtʁ sɑ̃.te/",
+     "bnph": "আ ভত্র সঁতে",
+     "enph": "a VOH-truh sahn-TAY",
+     "bn": "আপনার সুস্বাস্থ্য কামনায়!",
+     "en": "To your (good) health! (formal or group)"
+    },
+    {
+     "fr": "À la vôtre !",
+     "ipa": "/a la votʁ/",
+     "bnph": "আ লা ভোত্র",
+     "enph": "a la VOH-truh",
+     "bn": "আপনারও!",
+     "en": "To yours! (formal or group)"
+    },
+    {
+     "fr": "À ta santé !",
+     "ipa": "/a ta sɑ̃.te/",
+     "bnph": "আ তা সঁতে",
+     "enph": "a ta sahn-TAY",
+     "bn": "তোমার সুস্বাস্থ্য কামনায়!",
+     "en": "To your (good) health! (informal)"
+    },
+    {
+     "fr": "À la tienne !",
+     "ipa": "/a la tjɛn/",
+     "bnph": "আ লা তিয়েন",
+     "enph": "a la TYEN",
+     "bn": "তোমারও!",
+     "en": "To yours! (informal)"
+    },
+    {
+     "fr": "Santé !",
+     "ipa": "/sɑ̃.te/",
+     "bnph": "সঁতে",
+     "enph": "sahn-TAY",
+     "bn": "চিয়ার্স!",
+     "en": "Cheers! / Good health!"
+    }
+   ]
+  },
+  {
+   "title": "New expressions: conversation 1",
+   "bn": "Allez = আচ্ছা / তাহলে। বিদায় নেওয়ার আগে বলা হয়।",
+   "en": "Allez works like “oh well” or “right then” before you take your leave.",
+   "examples": [
+    {
+     "fr": "Allez, à bientôt !",
+     "ipa": "/a.le a bjɛ̃.to/",
+     "bnph": "আলে, আ বিয়াঁতো",
+     "enph": "a-LAY a byan-TOH",
+     "bn": "আচ্ছা, শীঘ্রই দেখা হবে!",
+     "en": "Oh well, see you soon!"
+    },
+    {
+     "fr": "Allez, bon appétit !",
+     "ipa": "/a.le bɔ.n‿a.pe.ti/",
+     "bnph": "আলে, বনাপেতি",
+     "enph": "a-LAY boh-na-pay-TEE",
+     "bn": "আচ্ছা, ভালো করে খাও!",
+     "en": "Oh well, have a good meal!"
+    },
+    {
+     "fr": "Allez, bonne pêche !",
+     "ipa": "/a.le bɔn pɛʃ/",
+     "bnph": "আলে, বন পেশ",
+     "enph": "a-LAY bun PESH",
+     "bn": "আচ্ছা, ভালো মাছ ধরা হোক! / তাহলে চলি!",
+     "en": "Oh well, have a good catch! / I’ll leave you to it!"
+    }
+   ]
+  },
+  {
+   "title": "New expressions: conversations 2–4",
+   "bn": "বিয়ের অভিনন্দন। Vivent বহুবচন, Vive একবচন। marié = বর, mariée = কনে।",
+   "en": "Wedding cheers. Vivent is plural, Vive is singular. marié = groom, mariée = bride.",
+   "examples": [
+    {
+     "fr": "Vivent les mariés !",
+     "ipa": "/viv le ma.ʁje/",
+     "bnph": "ভিভ লে মারিয়ে",
+     "enph": "veev lay mar-YAY",
+     "bn": "নবদম্পতি দীর্ঘজীবী হোক!",
+     "en": "Long live the bride and groom!"
+    },
+    {
+     "fr": "Vive le marié !",
+     "ipa": "/viv lə ma.ʁje/",
+     "bnph": "ভিভ ল মারিয়ে",
+     "enph": "veev luh mar-YAY",
+     "bn": "বর দীর্ঘজীবী হোক!",
+     "en": "Long live the groom!"
+    },
+    {
+     "fr": "Vive la mariée !",
+     "ipa": "/viv la ma.ʁje/",
+     "bnph": "ভিভ লা মারিয়ে",
+     "enph": "veev la mar-YAY",
+     "bn": "কনে দীর্ঘজীবী হোক!",
+     "en": "Long live the bride!"
+    }
+   ]
+  },
+  {
+   "title": "New expressions: conversations 5–7",
+   "bn": "দোকান ও রেস্তোরাঁয় দরকারি কথা।",
+   "en": "Useful phrases for shops and restaurants.",
+   "examples": [
+    {
+     "fr": "S’il vous plaît (S.V.P.)",
+     "ipa": "/sil vu plɛ/",
+     "bnph": "সিল ভু প্লে",
+     "enph": "seel voo PLEH",
+     "bn": "দয়া করে",
+     "en": "Please"
+    },
+    {
+     "fr": "Merci",
+     "ipa": "/mɛʁ.si/",
+     "bnph": "মের্সি",
+     "enph": "mehr-SEE",
+     "bn": "ধন্যবাদ",
+     "en": "Thank you"
+    },
+    {
+     "fr": "Merci bien",
+     "ipa": "/mɛʁ.si bjɛ̃/",
+     "bnph": "মের্সি বিয়াঁ",
+     "enph": "mehr-see BYAN",
+     "bn": "অনেক ধন্যবাদ",
+     "en": "Thanks a lot"
+    },
+    {
+     "fr": "C’est combien ?",
+     "ipa": "/sɛ kɔ̃.bjɛ̃/",
+     "bnph": "সে কঁবিয়াঁ",
+     "enph": "say kohm-BYAN",
+     "bn": "এটার দাম কত?",
+     "en": "How much is it?"
+    },
+    {
+     "fr": "L’addition, s’il vous plaît !",
+     "ipa": "/la.di.sjɔ̃ sil vu plɛ/",
+     "bnph": "লাদিসিয়োঁ, সিল ভু প্লে",
+     "enph": "la-dee-SYOHN seel voo PLEH",
+     "bn": "বিলটা দিন, দয়া করে!",
+     "en": "The bill, please!"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "fr": "Salutations",
+   "ipa": "/sa.ly.ta.sjɔ̃/",
+   "bnph": "সালুতাসিয়োঁ",
+   "enph": "sa-lew-ta-SYOHN",
+   "bn": "সম্ভাষণ",
+   "en": "Greetings"
+  },
+  {
+   "fr": "Bonjour !",
+   "ipa": "/bɔ̃.ʒuʁ/",
+   "bnph": "বঁজুর",
+   "enph": "bohn-ZHOOR",
+   "bn": "শুভ দিন / হ্যালো (দিনের বেলা)",
+   "en": "Hello! (daytime)"
+  },
+  {
+   "fr": "Bonsoir !",
+   "ipa": "/bɔ̃.swaʁ/",
+   "bnph": "বঁসোয়ার",
+   "enph": "bohn-SWAR",
+   "bn": "শুভ সন্ধ্যা",
+   "en": "Good evening!"
+  },
+  {
+   "fr": "Bonne nuit !",
+   "ipa": "/bɔn nɥi/",
+   "bnph": "বন নুই",
+   "enph": "bun NWEE",
+   "bn": "শুভ রাত্রি",
+   "en": "Good night!"
+  },
+  {
+   "fr": "Bon après-midi !",
+   "ipa": "/bɔ.n‿a.pʁɛ.mi.di/",
+   "bnph": "বনাপ্রে-মিদি",
+   "enph": "boh-na-preh-mee-DEE",
+   "bn": "শুভ অপরাহ্ন",
+   "en": "Good afternoon!"
+  },
+  {
+   "fr": "Salut !",
+   "ipa": "/sa.ly/",
+   "bnph": "সালু",
+   "enph": "sa-LEW",
+   "bn": "হাই / বিদায় (ঘরোয়া)",
+   "en": "Hi! / Bye! (informal)"
+  },
+  {
+   "fr": "Au revoir !",
+   "ipa": "/o ʁə.vwaʁ/",
+   "bnph": "ও রভোয়ার",
+   "enph": "oh ruh-VWAR",
+   "bn": "বিদায়",
+   "en": "Goodbye!"
+  },
+  {
+   "fr": "À bientôt !",
+   "ipa": "/a bjɛ̃.to/",
+   "bnph": "আ বিয়াঁতো",
+   "enph": "a byan-TOH",
+   "bn": "শীঘ্রই দেখা হবে",
+   "en": "See you soon!"
+  },
+  {
+   "fr": "À tout à l’heure !",
+   "ipa": "/a tu.ta.lœʁ/",
+   "bnph": "আ তুতা লর",
+   "enph": "a too-ta-LUR",
+   "bn": "একটু পরে দেখা হবে",
+   "en": "See you in a little while!"
+  },
+  {
+   "fr": "À plus tard !",
+   "ipa": "/a ply taʁ/",
+   "bnph": "আ প্লু তার",
+   "enph": "a plew TAR",
+   "bn": "পরে দেখা হবে",
+   "en": "See you later!"
+  },
+  {
+   "fr": "À plus !",
+   "ipa": "/a plys/",
+   "bnph": "আ প্লুস",
+   "enph": "a PLEWS",
+   "bn": "পরে দেখা হবে (ঘরোয়া)",
+   "en": "See you! (informal)"
+  },
+  {
+   "fr": "Bonjour monsieur !",
+   "ipa": "/bɔ̃.ʒuʁ mə.sjø/",
+   "bnph": "বঁজুর মসিয়ো",
+   "enph": "bohn-ZHOOR muh-SYUH",
+   "bn": "নমস্কার, মহাশয়",
+   "en": "Hello! (to a man)"
+  },
+  {
+   "fr": "Bonjour Madame Martin !",
+   "ipa": "/bɔ̃.ʒuʁ ma.dam maʁ.tɛ̃/",
+   "bnph": "বঁজুর মাদাম মার্ত্যাঁ",
+   "enph": "bohn-ZHOOR ma-DAM mar-TAN",
+   "bn": "নমস্কার, মিসেস মার্তাঁ",
+   "en": "Hello, Mrs Martin!"
+  },
+  {
+   "fr": "Salut Dominique !",
+   "ipa": "/sa.ly dɔ.mi.nik/",
+   "bnph": "সালু দোমিনিক",
+   "enph": "sa-LEW daw-mee-NEEK",
+   "bn": "এই যে দোমিনিক!",
+   "en": "Hi, Dominique!"
+  },
+  {
+   "fr": "Au revoir mademoiselle !",
+   "ipa": "/o ʁə.vwaʁ mad.mwa.zɛl/",
+   "bnph": "ও রভোয়ার মাদমোয়াজেল",
+   "enph": "oh ruh-VWAR mad-mwa-ZEL",
+   "bn": "বিদায়, কুমারী",
+   "en": "Goodbye, miss!"
+  },
+  {
+   "fr": "Un bisou",
+   "ipa": "/œ̃ bi.zu/",
+   "bnph": "আঁ বিজু",
+   "enph": "uhn bee-ZOO",
+   "bn": "চুমু (গালে, সম্ভাষণে)",
+   "en": "A kiss (greeting on the cheek)"
+  },
+  {
+   "fr": "Allez, bon voyage !",
+   "ipa": "/a.le bɔ̃ vwa.jaʒ/",
+   "bnph": "আলে, বঁ ভোয়াইয়াজ",
+   "enph": "a-LAY bohn vwa-YAZH",
+   "bn": "আচ্ছা, যাত্রা শুভ হোক!",
+   "en": "Have a good journey!"
+  },
+  {
+   "fr": "Bon week-end !",
+   "ipa": "/bɔ̃ wi.kɛnd/",
+   "bnph": "বঁ উইকেন্ড",
+   "enph": "bohn wee-KEND",
+   "bn": "সপ্তাহান্ত ভালো কাটুক!",
+   "en": "Have a good weekend!"
+  },
+  {
+   "fr": "Allez, bonne route !",
+   "ipa": "/a.le bɔn ʁut/",
+   "bnph": "আলে, বন রুত",
+   "enph": "a-LAY bun ROOT",
+   "bn": "আচ্ছা, সাবধানে যেও!",
+   "en": "Have a safe journey!"
+  },
+  {
+   "fr": "Bonnes vacances !",
+   "ipa": "/bɔn va.kɑ̃s/",
+   "bnph": "বন ভাকঁস",
+   "enph": "bun va-KAHNSS",
+   "bn": "ছুটি ভালো কাটুক!",
+   "en": "Have a good holiday!"
+  },
+  {
+   "fr": "Bonne année !",
+   "ipa": "/bɔn a.ne/",
+   "bnph": "বনানে",
+   "enph": "boh-na-NAY",
+   "bn": "শুভ নববর্ষ!",
+   "en": "Happy New Year!"
+  },
+  {
+   "fr": "Bon anniversaire !",
+   "ipa": "/bɔ.n‿a.ni.vɛʁ.sɛʁ/",
+   "bnph": "বনানিভেরসেয়ার",
+   "enph": "boh-na-nee-vehr-SEHR",
+   "bn": "শুভ জন্মদিন!",
+   "en": "Happy birthday!"
+  },
+  {
+   "fr": "À votre santé !",
+   "ipa": "/a vɔtʁ sɑ̃.te/",
+   "bnph": "আ ভত্র সঁতে",
+   "enph": "a VOH-truh sahn-TAY",
+   "bn": "আপনার সুস্বাস্থ্য কামনায়!",
+   "en": "To your (good) health! (formal or group)"
+  },
+  {
+   "fr": "À la vôtre !",
+   "ipa": "/a la votʁ/",
+   "bnph": "আ লা ভোত্র",
+   "enph": "a la VOH-truh",
+   "bn": "আপনারও!",
+   "en": "To yours! (formal or group)"
+  },
+  {
+   "fr": "À ta santé !",
+   "ipa": "/a ta sɑ̃.te/",
+   "bnph": "আ তা সঁতে",
+   "enph": "a ta sahn-TAY",
+   "bn": "তোমার সুস্বাস্থ্য কামনায়!",
+   "en": "To your (good) health! (informal)"
+  },
+  {
+   "fr": "À la tienne !",
+   "ipa": "/a la tjɛn/",
+   "bnph": "আ লা তিয়েন",
+   "enph": "a la TYEN",
+   "bn": "তোমারও!",
+   "en": "To yours! (informal)"
+  },
+  {
+   "fr": "Santé !",
+   "ipa": "/sɑ̃.te/",
+   "bnph": "সঁতে",
+   "enph": "sahn-TAY",
+   "bn": "চিয়ার্স!",
+   "en": "Cheers! / Good health!"
+  },
+  {
+   "fr": "Allez, à bientôt !",
+   "ipa": "/a.le a bjɛ̃.to/",
+   "bnph": "আলে, আ বিয়াঁতো",
+   "enph": "a-LAY a byan-TOH",
+   "bn": "আচ্ছা, শীঘ্রই দেখা হবে!",
+   "en": "Oh well, see you soon!"
+  },
+  {
+   "fr": "Allez, bon appétit !",
+   "ipa": "/a.le bɔ.n‿a.pe.ti/",
+   "bnph": "আলে, বনাপেতি",
+   "enph": "a-LAY boh-na-pay-TEE",
+   "bn": "আচ্ছা, ভালো করে খাও!",
+   "en": "Oh well, have a good meal!"
+  },
+  {
+   "fr": "Allez, bonne pêche !",
+   "ipa": "/a.le bɔn pɛʃ/",
+   "bnph": "আলে, বন পেশ",
+   "enph": "a-LAY bun PESH",
+   "bn": "আচ্ছা, ভালো মাছ ধরা হোক! / তাহলে চলি!",
+   "en": "Oh well, have a good catch! / I’ll leave you to it!"
+  },
+  {
+   "fr": "Vivent les mariés !",
+   "ipa": "/viv le ma.ʁje/",
+   "bnph": "ভিভ লে মারিয়ে",
+   "enph": "veev lay mar-YAY",
+   "bn": "নবদম্পতি দীর্ঘজীবী হোক!",
+   "en": "Long live the bride and groom!"
+  },
+  {
+   "fr": "Vive le marié !",
+   "ipa": "/viv lə ma.ʁje/",
+   "bnph": "ভিভ ল মারিয়ে",
+   "enph": "veev luh mar-YAY",
+   "bn": "বর দীর্ঘজীবী হোক!",
+   "en": "Long live the groom!"
+  },
+  {
+   "fr": "Vive la mariée !",
+   "ipa": "/viv la ma.ʁje/",
+   "bnph": "ভিভ লা মারিয়ে",
+   "enph": "veev la mar-YAY",
+   "bn": "কনে দীর্ঘজীবী হোক!",
+   "en": "Long live the bride!"
+  },
+  {
+   "fr": "S’il vous plaît (S.V.P.)",
+   "ipa": "/sil vu plɛ/",
+   "bnph": "সিল ভু প্লে",
+   "enph": "seel voo PLEH",
+   "bn": "দয়া করে",
+   "en": "Please"
+  },
+  {
+   "fr": "Merci",
+   "ipa": "/mɛʁ.si/",
+   "bnph": "মের্সি",
+   "enph": "mehr-SEE",
+   "bn": "ধন্যবাদ",
+   "en": "Thank you"
+  },
+  {
+   "fr": "Merci bien",
+   "ipa": "/mɛʁ.si bjɛ̃/",
+   "bnph": "মের্সি বিয়াঁ",
+   "enph": "mehr-see BYAN",
+   "bn": "অনেক ধন্যবাদ",
+   "en": "Thanks a lot"
+  },
+  {
+   "fr": "C’est combien ?",
+   "ipa": "/sɛ kɔ̃.bjɛ̃/",
+   "bnph": "সে কঁবিয়াঁ",
+   "enph": "say kohm-BYAN",
+   "bn": "এটার দাম কত?",
+   "en": "How much is it?"
+  },
+  {
+   "fr": "L’addition, s’il vous plaît !",
+   "ipa": "/la.di.sjɔ̃ sil vu plɛ/",
+   "bnph": "লাদিসিয়োঁ, সিল ভু প্লে",
+   "enph": "la-dee-SYOHN seel voo PLEH",
+   "bn": "বিলটা দিন, দয়া করে!",
+   "en": "The bill, please!"
+  }
+ ]
+}

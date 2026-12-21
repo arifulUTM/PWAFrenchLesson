@@ -123,6 +123,17 @@ details>.sec{margin:12px 0 6px;border-radius:999px;color:var(--accent);border-co
 #playAll{background:linear-gradient(135deg,#2a4bd7,#5b3fd0);color:#fff;border-radius:999px;padding:12px 24px}
 #stop{padding:11px 16px}
 .chip input:checked+span{background:var(--accent);border-color:var(--accent);color:#fff}
+.nt{--n:var(--accent);padding:0;margin:14px 0;border:1px solid var(--rule);border-left:4px solid var(--n);border-radius:16px;background:var(--card);overflow:hidden}
+.nt.tip{--n:#c98200;background:linear-gradient(rgba(255,190,40,.13),rgba(255,190,40,.05))}
+.nt .nh{display:flex;width:100%;gap:12px;align-items:center;text-align:left;padding:12px;border:0;border-radius:0;background:transparent;color:var(--ink);box-shadow:none;font:inherit;cursor:pointer}
+.ni{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--paper);font-size:19px}
+.nx{flex:1}.nx small{display:block;color:var(--n);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.nx b{font:700 17px/1.3 var(--serif)}
+.nc{color:var(--gr);font-size:22px;transition:transform .2s}.nt.shut .nc{transform:rotate(-90deg)}.nt.shut .nb{display:none}
+.nb{padding:0 12px 12px}.lg{background:var(--paper);border-radius:12px;padding:10px 12px;margin-top:8px;line-height:1.7}
+.nt .lg .bn,.nt .lg .en{margin:2px 0 0;font-size:15.5px}
+.tl{display:block;font-size:11px;font-weight:700;color:var(--gr);letter-spacing:.06em;text-transform:uppercase}
+.nt .exs{border:0;margin-top:14px}.nt .ex{border:1px solid var(--rule);border-radius:12px;background:var(--card);padding:10px;margin-top:8px}.nt .ex:last-child{border:1px solid var(--rule)}
+.nt .ex .t{min-width:0;overflow-wrap:anywhere}.nt .ex .ic{width:40px;height:40px}
 </style>
 </head>
 <body>
@@ -271,21 +282,25 @@ function row(it){
   r.append(b,t);
   return r;
 }
+const shut=new Set();
 function noteCard(n){
-  const c=el('div','nt');
-  if(n.title)c.append(el('h3','',n.title));
-  if(n.bn){const x=el('div','bn',n.bn);x.lang='bn';c.append(x)}
-  if(n.en)c.append(el('div','en',n.en));
-  if(Array.isArray(n.examples)&&n.examples.length){const w=el('div','exs');
+  const tip=n.type==='insight',c=el('div','nt'+(tip?' tip':'')),h=el('button','nh'),body=el('div','nb'),key=sec+'|'+n.title;
+  const tx=el('span','nx');tx.append(el('small','',tip?'Insight':'Study note'),el('b','',n.title||'Note'));
+  h.append(el('span','ni',tip?'💡':'📘'),tx,el('span','nc','⌄'));
+  const set=()=>{const x=shut.has(key);c.classList.toggle('shut',x);h.setAttribute('aria-expanded',!x)};
+  h.onclick=()=>{shut.has(key)?shut.delete(key):shut.add(key);set()};
+  c.append(h,body);set();
+  [['bn','বাংলা'],['en','English']].forEach(([k,l])=>{if(!n[k])return;const x=el('div','lg');x.append(el('span','tl',l),el('div',k,n[k]));if(k==='bn')x.lang='bn';body.append(x)});
+  if(Array.isArray(n.examples)&&n.examples.length){const w=el('div','exs');w.append(el('span','tl','Examples'));
     n.examples.forEach((ex,i)=>{const r=el('div','ex'),t=el('div','t');
-      const b=el('button','sec ic','▶');b.onclick=()=>{stopAll();playOne({id:'x'+i,fr:ex.fr,en:ex.en,bn:ex.bn})};
+      const b=el('button','sec ic','▶');b.setAttribute('aria-label','Play '+ex.fr);b.onclick=()=>{stopAll();playOne({id:'x'+i,fr:ex.fr,en:ex.en,bn:ex.bn})};
       t.append(el('div','fr',ex.fr));
       if(ex.ipa)t.append(el('div','ipa',ex.ipa));
       const eph=[ex.bnph,ex.enph].filter(Boolean).join('  ·  ');if(eph){const x=el('div','ph',eph);x.lang='bn';t.append(x)}
       if(ex.bn){const x=el('div','bn',ex.bn);x.lang='bn';t.append(x)}
       if(ex.en)t.append(el('div','en',ex.en));
       r.append(b,t);w.append(r)});
-    c.append(w)}
+    body.append(w)}
   return c}
 function selLessons(){
   if(lsn==='all')return lessons;
