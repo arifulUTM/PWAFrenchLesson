@@ -2,12 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<base href="/practice/">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Français A1">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="manifest" href="/manifest.json">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <title>Mon Français A1</title>
@@ -139,12 +140,12 @@ details>.sec{margin:12px 0 6px;border-radius:999px;color:var(--accent);border-co
 <body>
 <main>
 <header class="top">
-  <div><h1>Mon français A1</h1><p class="sub">Class · Book · Other</p><div class="flag"><i></i><i></i><i></i></div></div>
+  <div><h1>Mon français A1</h1><p class="sub"><a href="/" style="color:#fff">← Home</a> · Practice</p><div class="flag"><i></i><i></i><i></i></div></div>
   <button id="inst" class="sec" hidden>Install app</button>
 </header>
 
 <section id="tLessons">
-  <div class="secbar" id="secbar"></div>
+  <div class="secbar" id="secbar" hidden></div>
   <div class="row" id="flt" style="margin-bottom:12px" hidden>
     <label class="note">Lesson <select id="lsn"></select></label>
     <label class="note">Words per group <select id="gsz"><option>10</option><option>20</option><option>50</option></select></label>
@@ -177,11 +178,9 @@ const $=id=>document.getElementById(id);
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 // three separate sections, each with its own folder and its own lesson numbers (1, 2, 3 ...)
 const SECTIONS=[
-  {id:'class',name:'Class',dir:'data/class',pre:'class-'},
-  {id:'book',name:'Book',dir:'data/book',pre:'book-'},
   {id:'other',name:'Other',dir:'data/other',pre:''}
 ];
-let sec='class';try{const s=localStorage.getItem('fr-sec');if(SECTIONS.some(x=>x.id===s))sec=s}catch(e){}
+let sec='other';try{const s=localStorage.getItem('fr-sec');if(SECTIONS.some(x=>x.id===s))sec=s}catch(e){}
 let gsz=20,grp='all',lsn='all',allL={};
 function loadF(){try{gsz=+localStorage.getItem('fr-gsz')||20;grp=localStorage.getItem('fr-grp-'+sec)||'all';lsn=localStorage.getItem('fr-lsn-'+sec)||'all'}catch(e){gsz=20;grp='all';lsn='all'}}
 loadF();

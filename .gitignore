@@ -1,0 +1,6 @@
+node_modules
+.next
+out
+*.pdf
+*.mp3
+public/book
