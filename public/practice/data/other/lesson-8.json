@@ -1,0 +1,40 @@
+
+{
+  "id": 8,
+  "title": "Lesson 4 – Seasons in French",
+  "date": "2026-12-26",
+  "items": [
+    {
+      "fr": "Le printemps",
+      "ipa": "/lə pʁɛ̃.tɑ̃/",
+      "bnph": "ল্য প্রাঁতাঁ",
+      "enph": "luh pran-tahn",
+      "bn": "বসন্তকাল",
+      "en": "Spring"
+    },
+    {
+      "fr": "L'été",
+      "ipa": "/le.te/",
+      "bnph": "লে-তে",
+      "enph": "lay-tay",
+      "bn": "গ্রীষ্মকাল",
+      "en": "Summer"
+    },
+    {
+      "fr": "L'automne",
+      "ipa": "/lɔ.tɔn/",
+      "bnph": "লো-তোন",
+      "enph": "law-ton",
+      "bn": "শরৎকাল",
+      "en": "Autumn / Fall"
+    },
+    {
+      "fr": "L'hiver",
+      "ipa": "/li.vɛʁ/",
+      "bnph": "লি-ভের",
+      "enph": "lee-vair",
+      "bn": "শীতকাল",
+      "en": "Winter"
+    }
+  ]
+}
